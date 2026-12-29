@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Letras Livres para YouTube",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Busque e traduza letras enquanto assiste ao YouTube ou YouTube Music.",
   "permissions": [
     "activeTab",

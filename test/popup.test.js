@@ -31,3 +31,20 @@ test('traduz em blocos respeitando limite e informa falhas',async()=>{
   const input='Olá mundo '.repeat(100); const pieces=vm.runInContext('chunks',ctx)(input); assert.equal(pieces.join(''),input); assert.ok(pieces.every(p=>Buffer.byteLength(p)<=450)); nodes.lyrics.value=input; await nodes.translate.handlers.click(); assert.ok(requests.length>1); assert.match(nodes.status.textContent,/concluída/);
   const fail=harness(async()=>{throw new Error('rede')}); fail.nodes.lyrics.value='Hello'; await fail.nodes.translate.handlers.click(); assert.match(fail.nodes.status.textContent,/rede/); assert.equal(fail.nodes.translate.disabled,false);
 });
+const idiomas=['pt','en','es','ru'];
+test('as quatro páginas têm instalação, dúvidas, apoio, autor e link para os outros apps',()=>{
+ for(const l of idiomas){
+  const h=fs.readFileSync(`site/${l}/index.html`,'utf8');
+  assert.equal((h.match(/<li><h3>/g)||[]).length,5,l); assert.equal((h.match(/<details>/g)||[]).length,4,l);
+  for(const x of ['archive/refs/heads/main.zip','chrome://extensions','edge://extensions','brave://extensions','c23396a1-9c0e-4795-919e-d48e528074f2','bc1qzewr447fjwln66es26qdzkwmpqy3ukfvs89nnz','@jamesoliveiramg','jamesoliveira.vercel.app/apps']) assert.ok(h.includes(x),`${l}: ${x}`);
+  for(const [,arq] of h.matchAll(/(?:src|href)="\.\.\/([^"?/]+\.[a-z0-9]+)/g)) assert.ok(fs.existsSync(`site/${arq}`),`${l}: ${arq}`);
+  assert.equal(JSON.parse(h.match(/data-versos='([^']+)'/)[1]).length,3,l);
+ }
+});
+test('site e extensão usam o mesmo símbolo e fontes próprias',()=>{
+ assert.equal(fs.readFileSync('icon-8bit.svg','utf8'),fs.readFileSync('site/icon-8bit.svg','utf8'));
+ for(const css of ['style.css','site/style.css']){
+  const c=fs.readFileSync(css,'utf8'); assert.doesNotMatch(c,/https?:/);
+  const base=css.replace('style.css',''); for(const [,f] of c.matchAll(/url\('([^']+)'\)/g)) assert.ok(fs.existsSync(base+f),f);
+ }
+});

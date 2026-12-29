@@ -1,5 +1,12 @@
 # Estado do projeto
 
+## 28/12/2026: nova identidade (0.2.0)
+
+- Site nos quatro idiomas: karaokê dentro de um player de pixels, com demonstração que funciona (versos inventados, sem letra de música real), @ e "Mais apps".
+- Extensão: ícone novo e página de busca e tradução no mesmo visual. O painel dentro do YouTube continua neutro, de propósito, para combinar com a página.
+- Fontes guardadas no projeto (`fontes/` e `site/fontes/`), sem carregar nada do Google.
+- Quem já instalou precisa baixar o ZIP de novo e recarregar a extensão para ver o visual novo.
+
 Atualizado em 2026-12-23.
 
 ## Feito

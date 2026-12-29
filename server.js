@@ -90,7 +90,7 @@ app.get('/popup/chrome-shim.js', (_req, res) => {
   res.type('application/javascript').send(CHROME_SHIM);
 });
 
-for (const asset of ['popup.js', 'style.css', 'pix-chave.png', 'icon-8bit.svg']) {
+for (const asset of ['popup.js', 'style.css', 'pix-chave.png', 'icon-8bit.svg', 'fontes/familjen.woff2', 'fontes/pixelify.woff2']) {
   app.get(`/popup/${asset}`, (_req, res) => {
     res.sendFile(path.join(ROOT, asset));
   });
