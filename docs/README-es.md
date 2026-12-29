@@ -1,4 +1,4 @@
-# Letras Livres — letras y traducción para YouTube
+# YT-Lyrics — letras y traducción para YouTube
 
 Prototipo gratuito y de código abierto para buscar y traducir letras mientras usas YouTube o YouTube Music. Busca en LRCLIB, selecciona la canción correcta o pega texto. Traduce con el plan gratuito limitado de MyMemory o con LibreTranslate instalado localmente. Las letras aparecen en la ventana de la extensión; aún no están sincronizadas con el vídeo.
 

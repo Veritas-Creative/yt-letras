@@ -1,4 +1,4 @@
-/* Letras Livres: karaokê dentro de um player de pixels. */
+/* YT-Lyrics: karaokê dentro de um player de pixels. */
 @font-face { font-family: 'Familjen Grotesk'; src: url('fontes/familjen.woff2') format('woff2'); font-weight: 400 700; font-display: swap; }
 @font-face { font-family: 'Onest'; src: url('fontes/onest-ru.woff2') format('woff2'); font-weight: 100 900; font-display: swap; unicode-range: U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116; }
 @font-face { font-family: 'Pixelify Sans'; src: url('fontes/pixelify.woff2') format('woff2'); font-weight: 400 700; font-display: swap; }

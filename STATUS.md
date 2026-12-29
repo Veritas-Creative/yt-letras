@@ -1,5 +1,9 @@
 # Estado do projeto
 
+## 28/12/2026: nome novo, YT-Lyrics (0.2.1)
+
+- James trocou o nome Letras Livres por YT-Lyrics no site, na extensão e nos textos. O endereço e o que já está salvo na extensão não mudam (as chaves internas `letras-livres` ficam como estão, de propósito).
+
 ## 28/12/2026: nova identidade (0.2.0)
 
 - Site nos quatro idiomas: karaokê dentro de um player de pixels, com demonstração que funciona (versos inventados, sem letra de música real), @ e "Mais apps".

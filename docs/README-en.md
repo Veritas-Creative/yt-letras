@@ -1,4 +1,4 @@
-# Letras Livres — YouTube lyrics and translation
+# YT-Lyrics — YouTube lyrics and translation
 
 A free, open-source prototype for finding and translating song lyrics while using YouTube or YouTube Music. Search LRCLIB, select the correct recording, or paste text. Translate using MyMemory's free tier or a locally hosted LibreTranslate server. Lyrics appear in the extension popup; synchronized lyrics in the video are not implemented.
 

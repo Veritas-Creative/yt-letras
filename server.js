@@ -100,5 +100,5 @@ for (const asset of ['popup.js', 'style.css', 'pix-chave.png', 'icon-8bit.svg', 
 app.use(express.static(SITE_DIR));
 
 app.listen(PORT, HOST, () => {
-  console.log(`Letras Livres running at http://${HOST}:${PORT}`);
+  console.log(`YT-Lyrics running at http://${HOST}:${PORT}`);
 });

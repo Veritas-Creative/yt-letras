@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
-  "name": "Letras Livres para YouTube",
-  "version": "0.2.0",
+  "name": "YT-Lyrics: letra e tradução no YouTube",
+  "version": "0.2.1",
   "description": "Busque e traduza letras enquanto assiste ao YouTube ou YouTube Music.",
   "permissions": [
     "activeTab",
@@ -13,7 +13,7 @@
     "http://127.0.0.1/*"
   ],
   "action": {
-    "default_title": "Letras Livres",
+    "default_title": "YT-Lyrics",
     "default_icon": {
       "16": "icons/icon16.png",
       "32": "icons/icon32.png",
