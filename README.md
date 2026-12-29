@@ -1,3 +1,5 @@
+<p align="center"><img src="icons/icon128.png" width="96" alt="Ícone do YT-Lyrics"></p>
+
 # YT-Lyrics
 
 [English](docs/README-en.md) · [Español](docs/README-es.md) · [Русский](docs/README-ru.md) · Português
