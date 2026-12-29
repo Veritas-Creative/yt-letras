@@ -57,3 +57,4 @@ code { font: 500 14px/1.4 ui-monospace, Menlo, Consolas, monospace; overflow-wra
 footer { margin-top: 20px; text-align: center; }
 footer a { display: inline-flex; align-items: center; min-height: 44px; margin: 0 8px; color: #ffffff; font-weight: 600; text-underline-offset: 4px; }
 @media (max-width: 380px) { .grid { grid-template-columns: 1fr; } }
+.james { margin-left: 0.35em; vertical-align: -4px; }

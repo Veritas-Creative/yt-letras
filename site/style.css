@@ -145,3 +145,4 @@ footer a:hover { color: #ff7db4; }
   dd { margin-bottom: 0.6rem; }
 }
 @media (prefers-reduced-motion: reduce) { :root { scroll-behavior: auto; } }
+.james { margin-left: 0.35em; vertical-align: -4px; }
